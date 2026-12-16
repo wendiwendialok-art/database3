@@ -58,5 +58,15 @@
     "createdAt": 1797435785962,
     "createdAtText": "16/12/2026 22:43 WIB",
     "_id": "1b687811721e22f9"
+  },
+  {
+    "deviceId": "d04c2597b4cb77974277f62dd60adce4bce46d5db4d3ececb8e7530ce1e80fb8",
+    "hostname": "b592b2c0-2661-4df8-a161-3cc1df85ba9f",
+    "time": "16/12/2026 22:43 WIB",
+    "reason": "❌ Token bot tidak ditemukan di database",
+    "allowed": false,
+    "createdAt": 1797435795222,
+    "createdAtText": "16/12/2026 22:43 WIB",
+    "_id": "45a386c128aa6542"
   }
 ]
